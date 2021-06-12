@@ -1,0 +1,5 @@
+![new login](https://user-images.githubusercontent.com/83172564/121782124-a961cc80-cbda-11eb-8aa7-1d2090486f13.PNG)
+![register](https://user-images.githubusercontent.com/83172564/121782129-aebf1700-cbda-11eb-90de-7d9f984bb929.PNG)
+![forgot](https://user-images.githubusercontent.com/83172564/121782408-e67a8e80-cbdb-11eb-98a9-ec204d966cc2.PNG)
+![new dashboard](https://user-images.githubusercontent.com/83172564/121782420-f09c8d00-cbdb-11eb-89b9-a90bbd43ce28.PNG)
+![products](https://user-images.githubusercontent.com/83172564/121782424-f7c39b00-cbdb-11eb-8bb3-9ed7b72f17ce.PNG)
